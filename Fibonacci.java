@@ -17,7 +17,7 @@ public class Fibonacci {
 			System.out.println(a +" ,"+ b +" ,"+ temp +" ,"+ resultado);
 		}
 		
-		System.out.println("O resultado da soma dos 10 primeiro numeros é" + resultado);
+		System.out.println("O resultado da soma dos 10 primeiro numeros é " + resultado);
 	}
 
 }
