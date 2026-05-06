@@ -7,7 +7,7 @@ public class Fibonacci {
 		int a = 0, b = 1, temp, resultado = 0;
 		System.out.println("Vamos somar os 10 primeiros numeros da sequencia do Fibonacci!");
 		
-		for (int i = 0; i < 10; i++) {
+		for (int i = 0; i < 9; i++) {
 			resultado += b;
 			
 			temp = b;
